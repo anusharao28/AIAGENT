@@ -1,0 +1,72 @@
+{
+  "copilot.chat.servers": {
+    "playwright-agent": {
+      "description": "Playwright testing and browser automation",
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "enabled": true
+    },
+    "mysql-agent": {
+      "description": "MySQL database operations",
+      "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/uv",
+      "args": ["--directory", "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages", "run", "mysql_mcp_server"],
+      "env": {
+        "MYSQL_HOST": "localhost",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "root",
+        "MYSQL_PASSWORD": "AnuPrashu252629_",
+        "MYSQL_DATABASE": "rahulshettyacademy"
+      },
+      "enabled": true
+    },
+    "rest-api-agent": {
+      "description": "REST API testing and requests",
+      "command": "npx",
+      "args": ["-y", "dkmaker-mcp-rest-api"],
+      "env": {
+        "REST_BASE_URL": "https://rahulshettyacademy.com",
+        "HEADER_Accept": "application/json"
+      },
+      "enabled": true
+    },
+    "filesystem-agent": {
+      "description": "File and directory management",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/anushacrao/Desktop/CLAUDE"],
+      "enabled": true
+    },
+    "excel-agent": {
+      "description": "Excel spreadsheet operations",
+      "command": "npx",
+      "args": ["--yes", "@negokaz/excel-mcp-server"],
+      "env": {
+        "EXCEL_MCP_PAGING_CELLS_LIMIT": "4000"
+      },
+      "enabled": true
+    },
+    "github-agent": {
+      "description": "GitHub repository and pull request management",
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-github"],
+      "enabled": true
+    },
+    "browser-agent": {
+      "description": "Browser interaction and automation",
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-puppeteer"],
+      "enabled": true
+    },
+    "pdf-agent": {
+      "description": "PDF file processing and extraction",
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-pdf"],
+      "enabled": true
+    },
+    "memory-agent": {
+      "description": "Memory and knowledge graph management",
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-memory"],
+      "enabled": true
+    }
+  }
+}
